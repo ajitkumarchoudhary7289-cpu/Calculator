@@ -1,0 +1,6 @@
+{
+  "name": "Calculator Pro Max",
+  "description": "Smart Calculations. Powerful Results. Complete offline calculator suite with Standard, Scientific, EMI & 16 Financial Calculators, Unit Converter, History, and Custom Themes. Powered by Ajit Technologies.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

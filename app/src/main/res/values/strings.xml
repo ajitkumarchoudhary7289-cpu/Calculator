@@ -1,0 +1,50 @@
+<resources>
+    <string name="app_name">Calculator Pro Max</string>
+    <string name="app_name_upper">CALCULATOR PRO MAX</string>
+    <string name="app_tagline">Smart Calculations. Powerful Results.</string>
+    <string name="developer_branding">POWERED BY AJIT TECHNOLOGIES</string>
+    <string name="developer_name">AJIT TECHNOLOGIES</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_calculator">Calculator</string>
+    <string name="nav_finance">Finance</string>
+    <string name="nav_history">History</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Common Actions -->
+    <string name="action_calculate">Calculate</string>
+    <string name="action_reset">Reset</string>
+    <string name="action_copy">Copy Result</string>
+    <string name="action_share">Share Result</string>
+    <string name="action_back">Back</string>
+    <string name="action_clear_all">Clear All</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_favorite">Toggle Favorite</string>
+    <string name="msg_copied">Copied to clipboard</string>
+
+    <!-- Home -->
+    <string name="home_quick_calc">Quick Tools</string>
+    <string name="home_favorites">Favorites</string>
+    <string name="home_recent">Recent Calculations</string>
+    <string name="home_explore_finance">Financial Suite</string>
+
+    <!-- History -->
+    <string name="history_empty_title">No calculations yet</string>
+    <string name="history_empty_subtitle">Your saved standard, scientific, financial, and converter results will appear here.</string>
+    <string name="favorites_empty_title">No favorites pinned</string>
+    <string name="favorites_empty_subtitle">Tap the star icon on any calculation or tool to pin it for fast access.</string>
+
+    <!-- Settings -->
+    <string name="settings_appearance">Appearance</string>
+    <string name="settings_theme_mode">Theme Mode</string>
+    <string name="settings_color_theme">Color Accent</string>
+    <string name="settings_feedback">Interaction &amp; Feedback</string>
+    <string name="settings_haptics">Haptic Feedback</string>
+    <string name="settings_sound">Button Sound</string>
+    <string name="settings_data">Data Management</string>
+    <string name="settings_clear_history">Clear Calculation History</string>
+    <string name="settings_about">About</string>
+    <string name="settings_version">Version 1.0.0 • Offline Ready</string>
+    <string name="settings_offline_note">Works 100% offline with zero login and zero unnecessary permissions.</string>
+</resources>
